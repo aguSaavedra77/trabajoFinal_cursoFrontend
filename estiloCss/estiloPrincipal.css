@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: white;
+
+}
+
+/* ================= NAVBAR ================= */
+
+header {
+    background: #5f0b78;
+}
+
+nav {
+
+    width: 90%;
+    margin: auto;
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #d9a6ff;
+}
+
+.envios {
+    font-size: 15px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    height: calc(25vh + 20vw );
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+        url("../contenido multimedia/imgPrincipal.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    text-align: center;
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: calc(20px + 5vw);
+    color: #9fc2ff;
+    text-shadow:
+        0 0 10px #5b7dff,
+        0 0 25px #a24dff;
+
+}
+
+.hero h2 {
+    margin-top: 10px;
+    font-weight: 500;
+    font-size: calc(10px + 2vw);
+}
+
+.hero p {
+    width: 70%;
+    margin: 25px auto;
+    line-height: 30px;
+    color: #ddd;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 35px;
+    background: #8a2be2;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.boton:hover {
+    background: #a94cff;
+    transform: scale(1.05);
+}
+
+/* ================= PRESENTACION ================= */
+
+.presentacion {
+    width: 80%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.presentacion h2 {
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+.presentacion p {
+    color: #ccc;
+    line-height: 30px;
+}
+
+/* ================= CATEGORIAS ================= */
+
+.categorias {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.categoria {
+    width: 220px;
+    padding: 18px;
+    background: #d9d9d9;
+    color: #333;
+    text-align: center;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.categoria:hover {
+    background: #8a2be2;
+    color: white;
+    cursor: pointer;
+}
+
+
+@media only screen and (max-width: 900px){
+    .box-ul-nav li {
+        text-align: center;
+        text-align: center;
+        border-bottom: 1px solid #a7a;
+    }
+    .box-ul-nav{
+        padding: 10px 0 10px 0;
+        justify-content: center;
+    }
+    nav{
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+    .envios{
+        width: 100%;
+        text-align: left;
+    }
+    .hero p{
+        font-size: calc(5px + 2vw);
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 680px){
+ .box-ul-nav{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+ }
+}

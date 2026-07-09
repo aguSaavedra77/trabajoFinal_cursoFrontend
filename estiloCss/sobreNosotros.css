@@ -1,0 +1,376 @@
+/*================== RESET ==================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: white;
+
+}
+
+/*================== NAVBAR ==================*/
+
+header {
+
+    width: 100%;
+    background: #5f0b78;
+
+}
+
+nav {
+
+    width: 90%;
+    min-height: 70px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.envios {
+    font-size: 15px;
+    color: white;
+}
+
+nav ul {
+
+    list-style: none;
+
+    display: flex;
+    gap: 35px;
+
+}
+
+nav a {
+
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+
+}
+
+nav a:hover {
+
+    color: #cfa8ff;
+
+}
+
+/*================== HERO ==================*/
+
+.about {
+
+    width: 100%;
+    margin: 70px auto 40px;
+    text-align: center;
+
+}
+
+.about h1 {
+
+    font-size: calc(30px + 3vw);
+    color: #9fc2ff;
+
+    text-shadow:
+        0 0 10px #5b7dff,
+        0 0 20px #8a2be2;
+
+    margin-bottom: 25px;
+
+}
+
+.intro {
+
+    width: 70%;
+    margin: auto;
+
+    color: #d6d6d6;
+
+    line-height: 32px;
+
+    font-size: calc(12px + .5vw);
+
+}
+
+/*================== MISION Y VISION ==================*/
+
+.mision {
+
+    width: 90%;
+    margin: 70px auto;
+
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+
+}
+
+.card {
+
+    width: 430px;
+
+    background: #1b1b1b;
+
+    border: 2px solid #5f0b78;
+
+    border-radius: 18px;
+
+    padding: 35px;
+
+    transition: .3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #8a2be2;
+
+    box-shadow: 0 0 18px rgba(138, 43, 226, .35);
+
+}
+
+.card h2 {
+
+    color: #c897ff;
+
+    margin-bottom: 20px;
+
+}
+
+.card p {
+
+    color: #d2d2d2;
+
+    line-height: 28px;
+
+}
+
+/*================== BENEFICIOS ==================*/
+
+.beneficios {
+
+    width: 90%;
+    margin: 70px auto;
+
+    text-align: center;
+
+}
+
+.beneficios h2 {
+
+    margin-bottom: 35px;
+    font-size: 35px;
+
+}
+
+.lista {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+
+}
+
+.lista div {
+
+    background: #242424;
+
+    padding: 22px;
+
+    border-radius: 15px;
+
+    transition: .3s;
+
+}
+
+.lista div:hover {
+
+    background: #5f0b78;
+
+    transform: scale(1.03);
+
+}
+
+/*================== PRODUCTOS ==================*/
+
+.productos {
+
+    width: 90%;
+    margin: 70px auto;
+
+    text-align: center;
+
+}
+
+.productos h2 {
+
+    font-size: 35px;
+
+    margin-bottom: 40px;
+
+}
+
+.cards {
+
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+}
+
+.producto {
+
+    width: 250px;
+
+    background: #1f1f1f;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    border: 2px solid transparent;
+
+    transition: .3s;
+
+}
+
+.producto:hover {
+
+    border-color: #8a2be2;
+
+    transform: translateY(-8px);
+
+}
+
+.producto h3 {
+
+    margin-bottom: 15px;
+
+    color: #c897ff;
+
+}
+
+.producto p {
+
+    color: #d3d3d3;
+
+    line-height: 28px;
+
+}
+
+/*================== TABLA ==================*/
+
+.tabla {
+
+    width: 90%;
+    margin: 80px auto;
+
+}
+
+.tabla h2 {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 35px;
+
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+}
+
+th {
+
+    background: #5f0b78;
+
+    color: white;
+
+    padding: 18px;
+
+}
+
+td {
+
+    padding: 18px;
+
+    text-align: center;
+
+    background: #1f1f1f;
+
+}
+
+tr:nth-child(even) td {
+
+    background: #292929;
+
+}
+
+tr:hover td {
+
+    background: #3b2357;
+
+}
+
+/*================== RESPONSIVE ==================*/
+
+@media only screen and (max-width: 900px) {
+    .box-ul-nav li {
+        text-align: center;
+        text-align: center;
+        border-bottom: 1px solid #a7a;
+    }
+
+    .box-ul-nav {
+        padding: 10px 0 10px 0;
+        justify-content: center;
+    }
+
+    nav {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .envios {
+        width: 100%;
+        text-align: left;
+    }
+
+    .hero p {
+        font-size: calc(5px + 2vw);
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 680px) {
+    .box-ul-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .intro{
+        width: 90%;
+    }
+}
